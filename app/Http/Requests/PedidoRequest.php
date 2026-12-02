@@ -25,7 +25,7 @@ class PedidoRequest extends FormRequest
         $crear = $this->isMethod('POST');
         $reglas = [
             'cliente_id' => ($crear ? 'required' : 'sometimes|required').'|integer|exists:clientes,id',
-            'fecha' => ($crear ? 'required' : 'sometimes|required').'|date_format:Y-m-d'
+                        'fecha' => ($crear ? 'required' : 'sometimes|required').'|date_format:Y-m-d|after_or_equal:today'
         ];
         if ($crear) {
             $reglas['productos'] = 'required|array|min:1';
@@ -48,8 +48,9 @@ class PedidoRequest extends FormRequest
      */
     public function messages(): array
     {
-        return [
-            'productos.*.producto_id.exists' => 'El producto seleccionado no existe o no está disponible.'
+                return [
+            'productos.*.producto_id.exists' => 'El producto seleccionado no existe o no está disponible.',
+            'fecha.after_or_equal' => 'La fecha del pedido no puede ser anterior a hoy.'
         ];
     }
 }
