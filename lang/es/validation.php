@@ -1,0 +1,45 @@
+<?php
+
+return [
+    'after_or_equal' => 'El campo :attribute debe ser una fecha posterior o igual a :date.',
+    'array' => 'El campo :attribute debe ser un arreglo.',
+    'boolean' => 'El campo :attribute debe ser verdadero o falso.',
+    'date_format' => 'El campo :attribute no coincide con el formato :format.',
+    'distinct' => 'El campo :attribute tiene un valor duplicado.',
+    'exists' => 'El valor seleccionado en :attribute no existe.',
+    'in' => 'El valor seleccionado en :attribute no es válido.',
+    'integer' => 'El campo :attribute debe ser un número entero.',
+    'min' => [
+        'array' => 'El campo :attribute debe tener al menos :min elementos.',
+        'numeric' => 'El campo :attribute debe ser al menos :min.',
+        'string' => 'El campo :attribute debe tener al menos :min caracteres.',
+    ],
+    'max' => [
+        'array' => 'El campo :attribute no debe tener más de :max elementos.',
+        'numeric' => 'El campo :attribute no debe ser mayor a :max.',
+        'string' => 'El campo :attribute no debe ser mayor a :max caracteres.',
+    ],
+    'numeric' => 'El campo :attribute debe ser un número.',
+    'required' => 'El campo :attribute es obligatorio.',
+    'string' => 'El campo :attribute debe ser texto.',
+    'unique' => 'El valor de :attribute ya está registrado.',
+
+    'attributes' => [
+        'titulo' => 'título',
+        'descripcion' => 'descripción',
+        'fecha' => 'fecha',
+        'nombre' => 'nombre',
+        'telefono' => 'teléfono',
+        'tipo' => 'tipo',
+        'estado' => 'estado',
+        'categoria' => 'categoría',
+        'precio' => 'precio',
+        'disponible' => 'disponible',
+        'cliente_id' => 'cliente',
+        'pedido_id' => 'pedido',
+        'producto_id' => 'producto',
+        'cantidad' => 'cantidad',
+        'productos' => 'productos',
+        'observaciones' => 'observaciones',
+    ],
+];
